@@ -1,0 +1,22 @@
+## Interface: 30300
+## Title: Pathwatch Traductor
+## Notes: Entiende el chat en inglés, portugués, francés, alemán, italiano y ruso, con la traducción al español debajo de cada mensaje, y escribe en esos idiomas (/en, /pt...). Sin internet: todo va dentro. /traductor
+## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## Version: 1.0.1
+## X-License: Todos los derechos reservados (ver LICENCIA.txt)
+## IconTexture: Interface\AddOns\PathwatchTraductor\Media\Logo
+## AddonCompartmentFunc: PathwatchTraductor_OnAddonCompartmentClick
+## SavedVariables: PathwatchTraductorDB
+## X-Category: Chat
+## X-Licencia-Datos: Tatoeba CC BY 2.0 FR; MUSE CC BY-NC 4.0 (uso no comercial)
+
+Canal.lua
+Letra.lua
+Compat.lua
+Motor.lua
+Carnet.lua
+Datos_Deteccion.lua
+Kit.lua
+Nucleo.lua
+Hablar.lua
+Ventana.lua

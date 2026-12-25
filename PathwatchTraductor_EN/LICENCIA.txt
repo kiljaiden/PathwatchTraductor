@@ -1,0 +1,6 @@
+AUTORÍA Y LICENCIA — Pathwatch Traductor - paquete EN
+Paquete preparado por Don Arequipa - Líder de la Comunidad Wargames (2026).
+
+Los datos no son del autor del addon. Proceden de:
+   Tatoeba (OPUS), CC BY 2.0 FR, y MUSE (Facebook Research), CC BY-NC 4.0: no se puede usar con fines comerciales.
+Se distribuyen con esa licencia, que es la que manda en este paquete. Si lo compartes, conserva este aviso.

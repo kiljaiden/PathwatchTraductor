@@ -9,7 +9,7 @@ Entiende a cualquiera y contesta en su idioma. Funciona sin internet: los diccio
 ![versión](https://img.shields.io/badge/versión-1.0.1-blue) ![WoW](https://img.shields.io/badge/WoW-1.12_a_Retail-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
 
 > [!NOTE]
-> Los archivos de descarga se subirán pronto. Esta página ya explica todo lo que ofrece el addon.
+> **[Descargar la versión 1.0.1](https://github.com/kiljaiden/PathwatchTraductor/releases/latest)**
 
 ## Funciones
 
@@ -41,7 +41,7 @@ Entiende a cualquiera y contesta en su idioma. Funciona sin internet: los diccio
 
 ## Instalación
 
-1. Descarga el archivo cuando esté disponible y descomprímelo.
+1. Descarga el ZIP de la [última versión](https://github.com/kiljaiden/PathwatchTraductor/releases/latest) y descomprímelo.
 2. Copia estas carpetas en `World of Warcraft/Interface/AddOns`:
    - `PathwatchTraductor`
    - `PathwatchTraductor_EN`

@@ -1,0 +1,16 @@
+## Interface: 30300
+## Title: Pathwatch Traductor - Inglés
+## Notes: Leer el inglés en español. Se carga solo al primer mensaje en inglés.
+## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## Version: 1.0.0
+## LoadOnDemand: 1
+## Dependencies: PathwatchTraductor
+## X-Category: Chat
+## X-Licencia-Datos: Tatoeba CC BY 2.0 FR; MUSE CC BY-NC 4.0 (uso no comercial)
+
+Inicio.lua
+Frases_1.lua
+Frases_2.lua
+Frases_3.lua
+Frases_4.lua
+Palabras_1.lua
