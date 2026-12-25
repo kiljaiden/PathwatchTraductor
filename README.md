@@ -11,6 +11,10 @@ Entiende a cualquiera y contesta en su idioma. Funciona sin internet: los diccio
 > [!NOTE]
 > **[Descargar la versión 1.0.1](https://github.com/kiljaiden/PathwatchTraductor/releases/latest)**
 
+<p align="center">
+  <img src="captura.png" alt="Pathwatch Traductor en el juego" width="900">
+</p>
+
 ## Funciones
 
 ### Leer
