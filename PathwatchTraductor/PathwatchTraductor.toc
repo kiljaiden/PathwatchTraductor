@@ -2,7 +2,7 @@
 ## Title: Pathwatch Traductor
 ## Notes: Entiende el chat en inglés, portugués, francés, alemán, italiano y ruso, con la traducción al español debajo de cada mensaje, y escribe en esos idiomas (/en, /pt...). Sin internet: todo va dentro. /traductor
 ## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
-## Version: 1.0.1
+## Version: 1.0.2
 ## X-License: Todos los derechos reservados (ver LICENCIA.txt)
 ## IconTexture: Interface\AddOns\PathwatchTraductor\Media\Logo
 ## AddonCompartmentFunc: PathwatchTraductor_OnAddonCompartmentClick

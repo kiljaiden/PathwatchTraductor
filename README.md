@@ -6,10 +6,10 @@
 
 Entiende a cualquiera y contesta en su idioma. Funciona sin internet: los diccionarios van dentro.
 
-![versión](https://img.shields.io/badge/versión-1.0.1-blue) ![WoW](https://img.shields.io/badge/WoW-1.12_a_Retail-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
+![versión](https://img.shields.io/badge/versión-1.0.2-blue) ![WoW](https://img.shields.io/badge/WoW-1.12_a_Retail-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
 
 > [!NOTE]
-> **[Descargar la versión 1.0.1](https://github.com/kiljaiden/PathwatchTraductor/releases/latest)**
+> **[Descargar la versión 1.0.2](https://github.com/kiljaiden/PathwatchTraductor/releases/latest)**
 
 <p align="center">
   <img src="captura.png" alt="Pathwatch Traductor en el juego" width="900">
